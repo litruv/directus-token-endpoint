@@ -1,0 +1,22 @@
+{
+  "name": "directus-token-endpoint",
+  "description": "Directus extension endpoint to mint access and refresh tokens for authenticated users (desktop sessions)",
+  "icon": "extension",
+  "version": "1.0.0",
+  "keywords": [
+    "directus",
+    "directus-extension",
+    "directus-extension-endpoint"
+  ],
+  "files": [
+    "dist"
+  ],
+  "main": "dist/index.js",
+  "type": "commonjs",
+  "directus:extension": {
+    "host": "^11.0.0",
+    "type": "endpoint",
+    "path": "dist/index.js",
+    "source": "dist/index.js"
+  }
+}
